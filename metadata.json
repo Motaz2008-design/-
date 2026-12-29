@@ -1,0 +1,6 @@
+{
+  "name": "طفران شات – TAFRAN CHAT",
+  "description": "منصة الدردشة الصوتية والترفيه والألعاب والهدايا والوكالات والمنافسات الملكية — طفران شات (TAFRAN CHAT).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

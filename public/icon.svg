@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#1E160A" />
+      <stop offset="100%" stop-color="#060504" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B2" />
+      <stop offset="45%" stop-color="#F5B82E" />
+      <stop offset="100%" stop-color="#9A6B16" />
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#B47B1E" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="44" y="44" width="424" height="424" rx="88" fill="none" stroke="url(#gold)" stroke-width="6" stroke-opacity="0.72" />
+  <path d="M132 196 L184 134 L256 184 L328 134 L380 196 L354 244 H158 Z" fill="url(#gold)" />
+  <polygon points="256,156 274,180 256,204 238,180" fill="#FFF8E7" />
+  <rect x="210" y="256" width="92" height="118" rx="46" fill="url(#gold)" />
+  <rect x="224" y="270" width="64" height="86" rx="32" fill="#0B0805" />
+  <path d="M236 296 H276 M236 314 H276 M236 332 H276" stroke="url(#goldSoft)" stroke-width="7" stroke-linecap="round" />
+  <path d="M180 326 C180 382 214 404 256 404 C298 404 332 382 332 326" fill="none" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" />
+  <path d="M256 404 V434 M218 434 H294" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" />
+</svg>
